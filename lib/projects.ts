@@ -1,8 +1,8 @@
 /**
  * Content rule (§1)
  * ----------------
- * Every value below comes from the owner's CV. Nothing has been invented: where
- * the CV has no fact for a field (project URL, screenshots, the PROBLEM step),
+ * Content comes from the owner's CV and local project source/documentation.
+ * Where those sources have no fact for a field (URL, screenshot, PROBLEM step),
  * the field is either left out or kept as a clearly identifiable placeholder.
  *
  * Replace the bracketed values in this file only — the UI needs no changes.
@@ -143,7 +143,43 @@ export type OtherProject = {
 };
 
 export const otherProjects: OtherProject[] = [
-  
+  // Sources: ../enki/README.md, KAIROS_GPT_CONTEXT_FA.md and package manifests.
+  {
+    slug: "kairos",
+    name: "Kairos",
+    url: "https://kairosstudio.ir",
+    description:
+      "A multi-tenant store builder that turns Instagram content into online shops, with AI-assisted product extraction, customizable storefronts, and seller tools for managing catalogs, inventory and orders.",
+    year: "2026",
+    stack: [
+      { name: "Next.js", url: "https://nextjs.org" },
+      { name: "NestJS", url: "https://nestjs.com" },
+      { name: "TypeScript", url: "https://www.typescriptlang.org" },
+      { name: "PostgreSQL", url: "https://www.postgresql.org" },
+      { name: "TypeORM", url: "https://typeorm.io" },
+      { name: "Playwright", url: "https://playwright.dev" },
+      { name: "MinIO", url: "https://min.io" },
+      { name: "Docker", url: "https://www.docker.com" },
+    ],
+  },
+  // Sources: ../asurigland frontend/admin/backend modules and deployment docs.
+  {
+    slug: "asurigland",
+    name: "AsurigLand",
+    url: "https://asurigland.com",
+    description:
+      "A plant-care management platform connecting clients, specialists and administrators through maintenance plans, scheduled visits, plant records and care reports, with photo-based AI assessment integration.",
+    year: "2026",
+    stack: [
+      { name: "Next.js", url: "https://nextjs.org" },
+      { name: "NestJS", url: "https://nestjs.com" },
+      { name: "TypeScript", url: "https://www.typescriptlang.org" },
+      { name: "PostgreSQL", url: "https://www.postgresql.org" },
+      { name: "TypeORM", url: "https://typeorm.io" },
+      { name: "Tailwind CSS", url: "https://tailwindcss.com" },
+      { name: "Docker", url: "https://www.docker.com" },
+    ],
+  },
   {
     slug: "kamva",
     name: "Kamva Chart",
