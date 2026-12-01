@@ -45,8 +45,9 @@ export const projects: Project[] = [
     slug: "kairos",
     name: "Kairos",
     url: "https://kairosstudio.ir",
-    image: "/projects/kairos/logo.png",
-    imageKind: "logo",
+    image: "/projects/kairos/preview.png",
+    imageKind: "screenshot",
+    role: "Founder",
     description:
       "A multi-tenant store builder that turns Instagram content into online shops, with AI-assisted product extraction, customizable storefronts, and seller tools for managing catalogs, inventory and orders.",
     year: "2026",
@@ -66,8 +67,8 @@ export const projects: Project[] = [
     slug: "asurigland",
     name: "AsurigLand",
     url: "https://asurigland.com",
-    image: "/projects/asurigland/logo.jpg",
-    imageKind: "logo",
+    image: "/projects/asurigland/preview.png",
+    imageKind: "screenshot",
     description:
       "A plant-care management platform connecting clients, specialists and administrators through maintenance plans, scheduled visits, plant records and care reports, with photo-based AI assessment integration.",
     year: "2026",
