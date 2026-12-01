@@ -153,12 +153,12 @@ export default function Chapter03Proof({
                 <PendingImage
                   key={project.image}
                   src={project.image}
-                  alt={`${project.name} — ${t.proof.heading}`}
+                  alt={project.imageKind === "logo" ? `${project.name} logo` : `${project.name} — ${t.proof.heading}`}
                   width={1600}
                   height={1000}
                   available={Boolean(assets[project.slug]?.image)}
                   className="block animate-hero-fade"
-                  imageClassName="h-auto w-full"
+                  imageClassName={project.imageKind === "logo" ? "aspect-[16/10] w-full bg-white object-contain p-8 md:p-12" : "h-auto w-full"}
                   priority={index === 0}
                   sizes="(max-width: 768px) 100vw, 50vw"
                   label={t.proof.screenshotPending}

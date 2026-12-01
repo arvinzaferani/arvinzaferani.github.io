@@ -30,8 +30,9 @@ export type Project = {
   url?: string;
   /** §7 — dedicated icon per project, e.g. /projects/kidad/icon.svg */
   icon?: string;
-  /** §8 — dedicated screenshot per project, e.g. /projects/kidad/preview.webp */
+  /** Project visual: a screenshot or the project logo. */
   image?: string;
+  imageKind?: "screenshot" | "logo";
   stack: StackItem[];
   /** §12 — reserved for future dedicated case-study pages. */
   story?: ProjectStory;
@@ -39,6 +40,47 @@ export type Project = {
 
 /** §3 — primary selected projects. Kamva/KamvaChart is intentionally removed (§5). */
 export const projects: Project[] = [
+  // Sources: ../enki/README.md, KAIROS_GPT_CONTEXT_FA.md and package manifests.
+  {
+    slug: "kairos",
+    name: "Kairos",
+    url: "https://kairosstudio.ir",
+    image: "/projects/kairos/logo.png",
+    imageKind: "logo",
+    description:
+      "A multi-tenant store builder that turns Instagram content into online shops, with AI-assisted product extraction, customizable storefronts, and seller tools for managing catalogs, inventory and orders.",
+    year: "2026",
+    stack: [
+      { name: "Next.js", url: "https://nextjs.org" },
+      { name: "NestJS", url: "https://nestjs.com" },
+      { name: "TypeScript", url: "https://www.typescriptlang.org" },
+      { name: "PostgreSQL", url: "https://www.postgresql.org" },
+      { name: "TypeORM", url: "https://typeorm.io" },
+      { name: "Playwright", url: "https://playwright.dev" },
+      { name: "MinIO", url: "https://min.io" },
+      { name: "Docker", url: "https://www.docker.com" },
+    ],
+  },
+  // Sources: ../asurigland frontend/admin/backend modules and deployment docs.
+  {
+    slug: "asurigland",
+    name: "AsurigLand",
+    url: "https://asurigland.com",
+    image: "/projects/asurigland/logo.jpg",
+    imageKind: "logo",
+    description:
+      "A plant-care management platform connecting clients, specialists and administrators through maintenance plans, scheduled visits, plant records and care reports, with photo-based AI assessment integration.",
+    year: "2026",
+    stack: [
+      { name: "Next.js", url: "https://nextjs.org" },
+      { name: "NestJS", url: "https://nestjs.com" },
+      { name: "TypeScript", url: "https://www.typescriptlang.org" },
+      { name: "PostgreSQL", url: "https://www.postgresql.org" },
+      { name: "TypeORM", url: "https://typeorm.io" },
+      { name: "Tailwind CSS", url: "https://tailwindcss.com" },
+      { name: "Docker", url: "https://www.docker.com" },
+    ],
+  },
   {
     slug: "kidad",
     name: "Kidad",
@@ -143,43 +185,6 @@ export type OtherProject = {
 };
 
 export const otherProjects: OtherProject[] = [
-  // Sources: ../enki/README.md, KAIROS_GPT_CONTEXT_FA.md and package manifests.
-  {
-    slug: "kairos",
-    name: "Kairos",
-    url: "https://kairosstudio.ir",
-    description:
-      "A multi-tenant store builder that turns Instagram content into online shops, with AI-assisted product extraction, customizable storefronts, and seller tools for managing catalogs, inventory and orders.",
-    year: "2026",
-    stack: [
-      { name: "Next.js", url: "https://nextjs.org" },
-      { name: "NestJS", url: "https://nestjs.com" },
-      { name: "TypeScript", url: "https://www.typescriptlang.org" },
-      { name: "PostgreSQL", url: "https://www.postgresql.org" },
-      { name: "TypeORM", url: "https://typeorm.io" },
-      { name: "Playwright", url: "https://playwright.dev" },
-      { name: "MinIO", url: "https://min.io" },
-      { name: "Docker", url: "https://www.docker.com" },
-    ],
-  },
-  // Sources: ../asurigland frontend/admin/backend modules and deployment docs.
-  {
-    slug: "asurigland",
-    name: "AsurigLand",
-    url: "https://asurigland.com",
-    description:
-      "A plant-care management platform connecting clients, specialists and administrators through maintenance plans, scheduled visits, plant records and care reports, with photo-based AI assessment integration.",
-    year: "2026",
-    stack: [
-      { name: "Next.js", url: "https://nextjs.org" },
-      { name: "NestJS", url: "https://nestjs.com" },
-      { name: "TypeScript", url: "https://www.typescriptlang.org" },
-      { name: "PostgreSQL", url: "https://www.postgresql.org" },
-      { name: "TypeORM", url: "https://typeorm.io" },
-      { name: "Tailwind CSS", url: "https://tailwindcss.com" },
-      { name: "Docker", url: "https://www.docker.com" },
-    ],
-  },
   {
     slug: "kamva",
     name: "Kamva Chart",
